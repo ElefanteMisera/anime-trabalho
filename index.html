@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Personagem - Anime</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ficha de Personagem - Anime</h1>
+        <img id="personagem" src="goku.png" alt="Personagem Anime">
+
+        <div class="buttons">
+            <button onclick="trocarPersonagem()">Trocar Personagem</button>
+            <button onclick="mostrarInfo()">Mostrar Informações</button>
+        </div>
+
+        <div id="info" class="hidden">
+            <p><strong>Nome:</strong> <span id="nome">.</span></p>
+            <p><strong>Poder:</strong> <span id="poder">.</span></p>
+            <p><strong>Velocidade:</strong> <span id="velo">,</span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
